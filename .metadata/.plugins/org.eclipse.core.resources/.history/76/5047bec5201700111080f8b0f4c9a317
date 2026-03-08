@@ -1,0 +1,8 @@
+package com.coders.demo.controller;
+
+public class HomeController {
+
+	public void hello() {
+		System.out.println("hello...");
+	}
+}

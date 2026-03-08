@@ -1,0 +1,11 @@
+package com.coders.Mapping.entity;
+
+public class Employee {
+@Entity
+	private int id;
+	private String name;
+	private double salary;
+	
+	private Address address;
+	
+}

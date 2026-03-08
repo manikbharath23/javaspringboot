@@ -1,0 +1,43 @@
+package com.coders.task1.StudentController;
+
+import org.springframework.web.bind.annotation.*;
+
+@RestController
+//@RequestMapping("/students")
+public class StudentController {
+
+    @GetMapping("/test")
+    public String test() {
+        return "running!";
+    }
+
+    // GET - get student details
+    @GetMapping("/details")
+    public String details() {
+        return "Student details fetched";
+    }
+
+    // POST - create student
+    @PostMapping("/create")
+    public String createStudent() {
+        return "Student created successfully";
+    }
+
+    // PUT - full update
+    @PutMapping("/update")
+    public String updateStudent() {
+        return "Student fully updated";
+    }
+
+    // PATCH - partial update
+    @PatchMapping("/modify")
+    public String modifyStudent() {
+        return "Student partially updated";
+    }
+
+    // DELETE
+    @DeleteMapping("/delete")
+    public String deleteStudent() {
+        return "Student deleted successfully";
+    }
+}

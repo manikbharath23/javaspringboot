@@ -1,0 +1,12 @@
+package com.coders.student_management.controller;
+
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.coders.student_management.StudentEntity.Student;
+
+@RestController
+public class StudentController {
+
+}

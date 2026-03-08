@@ -1,0 +1,23 @@
+package com.coders.Mapping.service;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.coders.Mapping.entity.Student;
+
+@Service
+public class StudentService {
+List<Student> list=new ArrayList<Student>(Arrays.asList(
+	new Student(1,"abhi",22,88),
+	new Student(2,"shyam",23,98),
+	new Student(3,"ram",23,87),
+	new Student(4,"firoz",24,78)
+	));
+
+public List<Student> getAllStudents() {
+	return null;
+}
+}

@@ -1,0 +1,28 @@
+package com.coders.student_management.StudentRepostiory;
+
+import java.util.List;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Query;
+
+import com.coders.student_management.StudentEntity.Student;
+
+public interface StudentRepository extends JpaRepository<Student,Integer> {
+	
+	List<Student> findByName(String name);
+	List<Student> findByName(int age);
+	
+
+	 @Query("SELECT s FROM Student s WHERE s.course=?1")
+	    List<Student> getStudentsByCourse(String course);
+
+	    @Query("SELECT s FROM Student s WHERE s.age>?1")
+	    List<Student> getStudentsAgeGreater(int age);
+
+	    // Native SQL Queries
+	    @Query(value="SELECT * FROM students WHERE name=?1", nativeQuery=true)
+	    List<Student> getStudentByNameNative(String name);
+
+	    @Query(value="SELECT * FROM students WHERE course=?1", nativeQuery=true)
+	    List<Student> getStudentByCourseNative(String course);
+}

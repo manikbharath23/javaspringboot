@@ -1,0 +1,14 @@
+package com.coders.Mapping.entity;
+
+import jakarta.persistence.CascadeType;
+import jakarta.persistence.Entity;
+import jakarta.persistence.OneToMany;
+
+@Entity
+public class Department {
+
+	
+
+    @OneToMany(mappedBy = "employee_data", cascade = CascadeType.ALL)
+    private List<Project> projects;
+}

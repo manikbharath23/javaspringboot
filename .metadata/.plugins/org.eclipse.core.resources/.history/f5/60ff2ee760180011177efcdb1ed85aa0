@@ -1,0 +1,19 @@
+package com.coders.task1.entity;
+
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Component;
+
+@Component
+public class Student {
+
+    @Value("101")
+    private int id;
+
+    @Value("Bharath")
+    private String name;
+
+    public Student() {
+    }
+
+    // getters & setters
+}

@@ -1,0 +1,5 @@
+package com.coders.student_management.StudentRepostiory;
+
+public interface StudentRepository {
+
+}

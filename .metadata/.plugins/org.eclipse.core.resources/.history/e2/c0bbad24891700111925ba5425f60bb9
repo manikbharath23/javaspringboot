@@ -1,0 +1,77 @@
+package com.coders.demo.entity;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.context.annotation.Scope;
+import org.springframework.stereotype.Component;
+//package com.example.studentdemo;
+
+import org.springframework.stereotype.Component;
+
+
+@Scope("singleton")
+@Component
+public class Student {
+  private int sid;
+  private String name;
+  private int marks;
+  private int age;
+  @Autowired
+  private Address add;
+  private String Address;
+  
+
+  public Student() {
+	super();
+  }
+  @Autowired
+  public Student(@Value("1") int sid,@Value("VIkram") String name,@Value("22") int marks,@Value("88") int age,@Value("Hyd") String add) {
+	super();
+	this.sid = sid;
+	this.name = name;
+	this.marks = marks;
+	this.age = age;
+	this.Address=add;
+  }
+  
+  
+  public int getSid() {
+	return sid;
+  }
+  public void setSid(int sid) {
+	this.sid = sid;
+  }
+  public String getName() {
+	return name;
+  }
+  public void setName(String name) {
+	this.name = name;
+  }
+  public int getMarks() {
+	return marks;
+  }
+  public void setMarks(int marks) {
+	this.marks = marks;
+  }
+  public int getAge() {
+	return age;
+  }
+  public void setAge(int age) {
+	this.age = age;
+  }
+  
+  
+  public Address getAdd() {
+	return add;
+}
+  public void setAdd(Address add) {
+	this.add = add;
+  }
+  
+  @Override
+  public String toString() {
+	return "Student [sid=" + sid + ", name=" + name + ", marks=" + marks + ", age=" + age + "]";
+  }
+  
+   
+}

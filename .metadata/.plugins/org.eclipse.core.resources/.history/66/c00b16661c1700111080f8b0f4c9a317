@@ -1,0 +1,26 @@
+package com.coders.demo.entity;
+
+import org.springframework.stereotype.Component;
+//package com.example.studentdemo;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class Student {
+
+    private int id;
+    private String name;
+    private String course;
+
+    public Student() {
+        this.id = 101;
+        this.name = "Bharath";
+        this.course = "B.Tech Cyber Security";
+    }
+
+    public void display() {
+        System.out.println("Student ID: " + id);
+        System.out.println("Student Name: " + name);
+        System.out.println("Course: " + course);
+    }
+}

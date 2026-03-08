@@ -1,0 +1,10 @@
+package com.coders.Mapping.entity;
+
+import jakarta.persistence.JoinColumn;
+import jakarta.persistence.ManyToOne;
+
+public class MM {
+	@ManyToOne
+	@JoinColumn(name = "employee_id")
+	private Employee employee;
+}

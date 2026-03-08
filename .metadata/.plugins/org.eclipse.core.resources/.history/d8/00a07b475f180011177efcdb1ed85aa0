@@ -1,0 +1,6 @@
+package com.coders.Mapping.entity;
+
+import jakarta.persistence.JoinColumn;
+import jakarta.persistence.ManyToOne;
+
+

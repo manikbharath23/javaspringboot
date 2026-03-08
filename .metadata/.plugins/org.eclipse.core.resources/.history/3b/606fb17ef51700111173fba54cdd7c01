@@ -1,0 +1,21 @@
+package com.coders.Mapping;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import repository.EmployeeRepostiory;
+
+@SpringBootApplication
+public class Demo1Application {
+
+    private final EmployeeRepostiory employeeRepostiory;
+
+    Demo1Application(EmployeeRepostiory employeeRepostiory) {
+        this.employeeRepostiory = employeeRepostiory;
+    }
+
+	public static void main(String[] args) {
+		SpringApplication.run(Demo1Application.class, args);
+		System.out.println("one to one");
+	}
+
+}

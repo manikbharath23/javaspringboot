@@ -1,0 +1,5 @@
+package com.coders.entity;
+
+public class Student {
+
+}
